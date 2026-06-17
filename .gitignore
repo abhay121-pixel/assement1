@@ -1,0 +1,9 @@
+node_modules/
+.tools/
+.next/
+dist/
+*.log
+.env
+.env.local
+packages/backend/.env
+packages/worker/.env
